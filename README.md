@@ -24,3 +24,10 @@ python quarterly_summary.py
 
 ## Tools
 Power BI, Python
+## Quarterly Summary
+
+Portfolio MRR closed the quarter at 582K EGP across 8 companies. Growth was led by FarmLink (+23.9% vs Q3), Nilepay (+16.3%) and MedNote (+15.0%).
+
+The main risk is cash. Six of the eight companies have less than 6 months of runway. Nilepay (0.9 months), Cairo Cart (1.0) and SoukAI (1.9) need immediate attention, while MedNote is the strongest at about 21 months.
+
+Recommendation: prioritise follow-on funding or a cost reset for the three shortest-runway companies before the next reporting cycle.
